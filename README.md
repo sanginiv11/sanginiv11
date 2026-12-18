@@ -32,16 +32,7 @@ I like the places where electronics, mathematics and computation overlap: a sign
   </picture>
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/motorpulse-dark.svg">
-    <img src="./assets/cards/motorpulse-light.svg" alt="MotorPulse: an AI-powered industrial motor monitoring dashboard. A simulation-based dashboard with FFT signal analysis, energy analytics and Extra Trees and XGBoost fault classification behind a Flask backend. Python, Flask, JavaScript, FFT, XGBoost, Render." width="100%">
-  </picture>
-  <br>
-  <a href="https://github.com/sanginiv11/Motor-pulse-dashboard">repository</a> &nbsp;✦&nbsp; <a href="https://motor-pulse-dashboard.onrender.com/">live demo</a>
-</div>
 
-<br>
 
 <div align="center">
   <picture>
