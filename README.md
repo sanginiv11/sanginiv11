@@ -78,6 +78,19 @@ I work with images and signals, from satellite pixels to the time between heartb
 
 <br>
 
+<div align="center">
+  <a href="https://github.com/sanginiv11/Motor-pulse-dashboard">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/motorpulse-dark.svg">
+      <img src="./assets/cards/motorpulse-light.svg" alt="MotorPulse. I built a dashboard that tracks power, speed and vibration in a simulated motor. It uses frequency analysis and two machine learning models to distinguish healthy operation from five fault conditions." width="100%">
+    </picture>
+  </a>
+  <br>
+  <a href="https://github.com/sanginiv11/Motor-pulse-dashboard">View project</a> &nbsp;✦&nbsp; <a href="https://motor-pulse-dashboard.onrender.com/">Open live dashboard</a>
+</div>
+
+<br>
+
 <p align="center"><sub>More experiments live in <a href="https://github.com/sanginiv11?tab=repositories">my repositories</a>.</sub></p>
 
 <div align="center">
