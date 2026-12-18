@@ -101,44 +101,6 @@ I like the places where electronics, mathematics and computation overlap: a sign
   <img src="./assets/dividers/flowers.svg" alt="" width="100%">
 </div>
 
-<!-- GROWING -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/growing-dark.svg">
-    <img src="./assets/headings/growing-light.svg" alt="Currently Growing" width="100%">
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/panels/growing-dark.svg">
-    <img src="./assets/panels/growing-light.svg" alt="Things I'm learning: Python and independent programming, Data Structures and Algorithms, Generative AI and LLMs, software engineering, system design." width="100%">
-  </picture>
-</div>
-
-<div align="center">
-  <img src="./assets/dividers/stars.svg" alt="" width="100%">
-</div>
-
-<!-- MILESTONES -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/milestones-dark.svg">
-    <img src="./assets/headings/milestones-light.svg" alt="Little Milestones" width="100%">
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/panels/milestones-dark.svg">
-    <img src="./assets/panels/milestones-light.svg" alt="Leadership: Event Coordinator at IEEE Signal Processing Society (Jan 2026, POCO and SPS Seasonal School); Video Editor at IEEE Region 10 Asia-Pacific (Nov 2025, TENCON 2026 Humanitarian Technology Activities track); Event Coordinator at IEEE SIT Pune (Sep 2025, SignalScape 2025). Competitions: First Runner-Up at STARTUPCON 5.0 Pitch Deck Competition (Feb 2026); Top 10 at HACKOVERFLOW 3.0 Hackathon (Mar 2025); Participant in the Smart India Hackathon internal round (Sep 2026). Certification: SQL (Intermediate), HackerRank." width="100%">
-  </picture>
-</div>
-
-<div align="center">
-  <img src="./assets/dividers/flowers.svg" alt="" width="100%">
-</div>
-
 <!-- ACTIVITY -->
 <div align="center">
   <picture>
