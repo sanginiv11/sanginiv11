@@ -29,8 +29,8 @@ I work with images and signals, from satellite pixels to the time between heartb
 <div align="center">
   <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/chest-xray-dark-v2.svg">
-      <img src="./assets/cards/chest-xray-light-v2.svg" alt="Chest X-ray Lung Segmentation. I compared six combinations of model and image preprocessing. Attention U-Net scored 0.945 mean Dice on 21 Montgomery X-rays and 0.868 on 40 Shenzhen X-rays without retraining." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/chest-xray-dark-v2.svg?v=mini1">
+      <img src="./assets/cards/chest-xray-light-v2.svg?v=mini1" alt="Chest X-ray Lung Segmentation. I compared six combinations of model and image preprocessing. Attention U-Net scored 0.945 mean Dice on 21 Montgomery X-rays and 0.868 on 40 Shenzhen X-rays without retraining." width="100%">
     </picture>
   </a>
   <br>
@@ -42,8 +42,8 @@ I work with images and signals, from satellite pixels to the time between heartb
 <div align="center">
   <a href="https://github.com/sanginiv11/Satellite-Based-Land-Cover-Classification-Using-Machine-Learning">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/landcover-dark-v2.svg">
-      <img src="./assets/cards/landcover-light-v2.svg" alt="Satellite Land Cover Classification. Can nearby pixels help identify the terrain at the center? I compared over 20 classifiers on Landsat imagery. The selected gradient boosting model reached 91.9% accuracy on 2,000 test pixels." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/landcover-dark-v2.svg?v=mini1">
+      <img src="./assets/cards/landcover-light-v2.svg?v=mini1" alt="Satellite Land Cover Classification. Can nearby pixels help identify the terrain at the center? I compared over 20 classifiers on Landsat imagery. The selected gradient boosting model reached 91.9% accuracy on 2,000 test pixels." width="100%">
     </picture>
   </a>
   <br>
@@ -55,8 +55,8 @@ I work with images and signals, from satellite pixels to the time between heartb
 <div align="center">
   <a href="https://github.com/sanginiv11/Predicting-Cognitive-Workload-from-Heart-Rate-Variability">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/hrv-dark-v2.svg">
-      <img src="./assets/cards/hrv-light-v2.svg" alt="Heart Rate Variability and Cognitive Workload. I tested whether heart rate variability predicts mental workload across 30 participants. For people outside the training set, linear regression failed to beat a simple average workload prediction." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/hrv-dark-v2.svg?v=mini1">
+      <img src="./assets/cards/hrv-light-v2.svg?v=mini1" alt="Heart Rate Variability and Cognitive Workload. I tested whether heart rate variability predicts mental workload across 30 participants. For people outside the training set, linear regression failed to beat a simple average workload prediction." width="100%">
     </picture>
   </a>
   <br>
@@ -68,8 +68,8 @@ I work with images and signals, from satellite pixels to the time between heartb
 <div align="center">
   <a href="https://github.com/sanginiv11/RESQNET">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/resqnet-dark-v2.svg">
-      <img src="./assets/cards/resqnet-light-v2.svg" alt="RESQNET. I built a map where users can submit fictional incidents, find nearby services and follow simulated responders. A Flask API assigns priority using keywords in each report." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/resqnet-dark-v2.svg?v=mini1">
+      <img src="./assets/cards/resqnet-light-v2.svg?v=mini1" alt="RESQNET. I built a map where users can submit fictional incidents, find nearby services and follow simulated responders. A Flask API assigns priority using keywords in each report." width="100%">
     </picture>
   </a>
   <br>
@@ -81,8 +81,8 @@ I work with images and signals, from satellite pixels to the time between heartb
 <div align="center">
   <a href="https://github.com/sanginiv11/Motor-pulse-dashboard">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/motorpulse-dark.svg">
-      <img src="./assets/cards/motorpulse-light.svg" alt="MotorPulse. I built a dashboard that tracks power, speed and vibration in a simulated motor. It uses frequency analysis and two machine learning models to distinguish healthy operation from five fault conditions." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/motorpulse-dark.svg?v=mini1">
+      <img src="./assets/cards/motorpulse-light.svg?v=mini1" alt="MotorPulse. I built a dashboard that tracks power, speed and vibration in a simulated motor. It uses frequency analysis and two machine learning models to distinguish healthy operation from five fault conditions." width="100%">
     </picture>
   </a>
   <br>
