@@ -1,10 +1,14 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Sangini Verma. Somewhere between circuits, code and curiosity. An illustrated night-time desk with a laptop, books, headphones, plants and a starry window." width="100%">
+  <img src="./assets/banner-v2.svg" alt="Sangini Verma. Somewhere between circuits, code and curiosity. An illustrated night-time desk with a laptop, books, headphones, plants and a starry window." width="100%">
 </div>
 
 <div align="center">
   <img src="./assets/dividers/stars.svg" alt="" width="100%">
 </div>
+
+<p align="center">
+  <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation">Chest X-ray</a> &nbsp;·&nbsp; <a href="https://github.com/sanginiv11/Satellite-Based-Land-Cover-Classification-Using-Machine-Learning">Satellite classification</a> &nbsp;·&nbsp; <a href="https://github.com/sanginiv11/Predicting-Cognitive-Workload-from-Heart-Rate-Variability">Heart rate variability</a> &nbsp;·&nbsp; <a href="https://github.com/sanginiv11/RESQNET">RESQNET</a>
+</p>
 
 <!-- ABOUT -->
 <div align="center">
@@ -29,8 +33,8 @@ I work with images and signals, from satellite pixels to the time between heartb
 <div align="center">
   <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/chest-xray-dark.svg">
-      <img src="./assets/cards/chest-xray-light.svg" alt="Chest X-ray Lung Segmentation. I compared six combinations of model and image preprocessing. Attention U-Net scored 0.945 mean Dice on 21 Montgomery X-rays and 0.868 on 40 Shenzhen X-rays without retraining." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/chest-xray-dark-v2.svg">
+      <img src="./assets/cards/chest-xray-light-v2.svg" alt="Chest X-ray Lung Segmentation. I compared six combinations of model and image preprocessing. Attention U-Net scored 0.945 mean Dice on 21 Montgomery X-rays and 0.868 on 40 Shenzhen X-rays without retraining." width="100%">
     </picture>
   </a>
   <br>
@@ -42,8 +46,8 @@ I work with images and signals, from satellite pixels to the time between heartb
 <div align="center">
   <a href="https://github.com/sanginiv11/Satellite-Based-Land-Cover-Classification-Using-Machine-Learning">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/landcover-dark.svg">
-      <img src="./assets/cards/landcover-light.svg" alt="Satellite Land Cover Classification. Can nearby pixels help identify the terrain at the center? I compared over 20 classifiers on Landsat imagery. The selected gradient boosting model reached 91.9% accuracy on 2,000 test pixels." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/landcover-dark-v2.svg">
+      <img src="./assets/cards/landcover-light-v2.svg" alt="Satellite Land Cover Classification. Can nearby pixels help identify the terrain at the center? I compared over 20 classifiers on Landsat imagery. The selected gradient boosting model reached 91.9% accuracy on 2,000 test pixels." width="100%">
     </picture>
   </a>
   <br>
@@ -55,8 +59,8 @@ I work with images and signals, from satellite pixels to the time between heartb
 <div align="center">
   <a href="https://github.com/sanginiv11/Predicting-Cognitive-Workload-from-Heart-Rate-Variability">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/hrv-dark.svg">
-      <img src="./assets/cards/hrv-light.svg" alt="Heart Rate Variability and Cognitive Workload. I tested whether heart rate variability predicts mental workload across 30 participants. For people outside the training set, linear regression failed to beat a simple average workload prediction." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/hrv-dark-v2.svg">
+      <img src="./assets/cards/hrv-light-v2.svg" alt="Heart Rate Variability and Cognitive Workload. I tested whether heart rate variability predicts mental workload across 30 participants. For people outside the training set, linear regression failed to beat a simple average workload prediction." width="100%">
     </picture>
   </a>
   <br>
@@ -68,8 +72,8 @@ I work with images and signals, from satellite pixels to the time between heartb
 <div align="center">
   <a href="https://github.com/sanginiv11/RESQNET">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/resqnet-dark.svg">
-      <img src="./assets/cards/resqnet-light.svg" alt="RESQNET. I built a map where users can submit fictional incidents, find nearby services and follow simulated responders. A Flask API assigns priority using keywords in each report." width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/resqnet-dark-v2.svg">
+      <img src="./assets/cards/resqnet-light-v2.svg" alt="RESQNET. I built a map where users can submit fictional incidents, find nearby services and follow simulated responders. A Flask API assigns priority using keywords in each report." width="100%">
     </picture>
   </a>
   <br>
@@ -94,8 +98,8 @@ I work with images and signals, from satellite pixels to the time between heartb
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/panels/tools-dark.svg">
-    <img src="./assets/panels/tools-light.svg" alt="Tools of my trade. Programming: Python, C, C++, SQL. Software development: React, Vite, Flask, REST APIs, JavaScript, HTML, CSS. AI and machine learning: NumPy, Pandas, scikit-learn, Matplotlib, PyTorch. Electronics and signal processing: MATLAB, Simulink, LTspice, FFT and DSP. Development tools: Git, GitHub, Linux, VS Code, Jupyter, Render, Netlify." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/panels/tools-dark-v2.svg">
+    <img src="./assets/panels/tools-light-v2.svg" alt="Tools of my trade. Programming: Python, C, C++, SQL. Software development: React, Vite, Flask, REST APIs, JavaScript, HTML, CSS. AI and machine learning: NumPy, Pandas, scikit-learn, Matplotlib, PyTorch. Electronics and signal processing: MATLAB, Simulink, LTspice, FFT and DSP. Development tools: Git, GitHub, Linux, VS Code, Jupyter, Render, Netlify." width="100%">
   </picture>
 </div>
 
