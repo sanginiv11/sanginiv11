@@ -32,7 +32,9 @@ I like the places where electronics, mathematics and computation overlap: a sign
   </picture>
 </div>
 
+### [MotorPulse](https://github.com/sanginiv11/Motor-pulse-dashboard) · Industrial monitoring
 
+I built a dashboard that simulates motor telemetry, analyzes vibration spectra and estimates energy use. The fault classifier works on windows of eight sensor channels. [Explore the inference code](https://github.com/sanginiv11/Motor-pulse-dashboard/blob/main/motor_ai/inference.py).
 
 <div align="center">
   <picture>
