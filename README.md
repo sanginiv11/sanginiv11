@@ -172,23 +172,13 @@ I like the places where electronics, mathematics and computation overlap: a sign
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sanginiv11&custom_title=Contribution%20Graph&bg_color=2A1B3D&color=BBA9D1&line=B9A6D6&point=E3A9BE&area=true&area_color=54406F&hide_border=true">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=sanginiv11&custom_title=Contribution%20Graph&bg_color=FBF6EE&color=7E6C98&line=9B86C4&point=C47E9B&area=true&area_color=E6DDF5&hide_border=true" alt="Contribution graph for sanginiv11" width="100%">
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/sanginiv11/sanginiv11/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/sanginiv11/sanginiv11/output/github-snake.svg"
+      alt="A pastel snake eating my contribution graph"
+      width="100%">
   </picture>
 </div>
-
-<!--
-  OPTIONAL: pastel contribution snake.
-  1. Add .github/workflows/snake.yml (included in this folder) and run it once from the Actions tab.
-  2. When the "output" branch exists, delete this comment wrapper to show the snake.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanginiv11/sanginiv11/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/sanginiv11/sanginiv11/output/github-snake.svg" alt="A pastel snake eating my contribution graph" width="100%">
-  </picture>
-</div>
--->
 
 <div align="center">
   <img src="./assets/dividers/stars.svg" alt="" width="100%">
