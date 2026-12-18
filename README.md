@@ -122,8 +122,8 @@ I work with images and signals, from satellite pixels to the time between heartb
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sanginiv11&layout=compact&langs_count=6&custom_title=Languages%20I%20Reach%20For&bg_color=2A1B3D&border_color=54406F&border_radius=14&title_color=F3EAF7&text_color=BBA9D1">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanginiv11&layout=compact&langs_count=6&custom_title=Languages%20I%20Reach%20For&bg_color=FBF6EE&border_color=D9CCEE&border_radius=14&title_color=44305C&text_color=7E6C98" alt="Most used languages on GitHub" height="170">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/panels/languages-contrast-dark.svg">
+    <img src="./assets/panels/languages-contrast-light.svg" alt="Most used languages on GitHub" height="170">
   </picture>
 </div>
 
