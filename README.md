@@ -128,9 +128,9 @@ I work with images and signals, from satellite pixels to the time between heartb
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/sanginiv11/sanginiv11/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/sanginiv11/sanginiv11/output/github-snake.svg"
-      alt="A pink snake eating my green GitHub contribution squares"
+      srcset="https://raw.githubusercontent.com/sanginiv11/sanginiv11/output/github-snake-dark.svg?v=lavender2">
+    <img src="https://raw.githubusercontent.com/sanginiv11/sanginiv11/output/github-snake.svg?v=lavender2"
+      alt="A pink snake eating my lavender GitHub contribution squares"
       width="100%">
   </picture>
 </div>
