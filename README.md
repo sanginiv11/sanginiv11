@@ -16,13 +16,7 @@
 
 I'm an Electronics and Telecommunication Engineering student at **Symbiosis Institute of Technology, Pune**, with a minor in Artificial Intelligence and Machine Learning. I graduate in 2028.
 
-I like the places where electronics, mathematics and computation overlap: a signal that becomes a number, a number that becomes a model, and a model that ends up as something you can open in a browser. I'm interested in software engineering, applied AI and intelligent systems, and right now I'm learning Generative AI, Python and software architecture.
-
-<p align="center"><i>Turning my &ldquo;I have no idea how to do this&rdquo; into deployed projects.</i></p>
-
-<div align="center">
-  <img src="./assets/dividers/flowers.svg" alt="" width="100%">
-</div>
+I work with images and signals, from satellite pixels to the time between heartbeats. My favorite question is what happens when a model meets data from a new place or a new person.
 
 <!-- LABORATORY -->
 <div align="center">
@@ -33,46 +27,56 @@ I like the places where electronics, mathematics and computation overlap: a sign
 </div>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/resqnet-dark.svg">
-    <img src="./assets/cards/resqnet-light.svg" alt="RESQNET: an AI-assisted emergency response web application. Report an emergency, see nearby hospitals, fire and police stations on a live map, get an AI-assigned priority and follow responder ETA. React, Vite, Leaflet, Flask, SQLite, Netlify, Render." width="100%">
-  </picture>
+  <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/chest-xray-dark.svg">
+      <img src="./assets/cards/chest-xray-light.svg" alt="Chest X-ray Lung Segmentation. I compared six combinations of model and image preprocessing. Attention U-Net scored 0.945 mean Dice on 21 Montgomery X-rays and 0.868 on 40 Shenzhen X-rays without retraining." width="100%">
+    </picture>
+  </a>
   <br>
-  <a href="https://github.com/sanginiv11/RESQNET">repository</a> &nbsp;✦&nbsp; <a href="https://resqnetapp.netlify.app">live demo</a>
+  <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation">View project</a> &nbsp;✦&nbsp; <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation/blob/main/STUDY.md">Study design</a>
 </div>
 
 <br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/landcover-dark.svg">
-    <img src="./assets/cards/landcover-light.svg" alt="Satellite-Based Land Cover Classification: six land-cover types from Landsat multispectral pixels. Compared 20+ classifiers; about 92% test accuracy (kappa 0.90) with HistGradientBoosting. Python, scikit-learn, Jupyter." width="100%">
-  </picture>
+  <a href="https://github.com/sanginiv11/Satellite-Based-Land-Cover-Classification-Using-Machine-Learning">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/landcover-dark.svg">
+      <img src="./assets/cards/landcover-light.svg" alt="Satellite Land Cover Classification. Can nearby pixels help identify the terrain at the center? I compared over 20 classifiers on Landsat imagery. The selected gradient boosting model reached 91.9% accuracy on 2,000 test pixels." width="100%">
+    </picture>
+  </a>
   <br>
-  <a href="https://github.com/sanginiv11/Satellite-Based-Land-Cover-Classification-Using-Machine-Learning">repository</a>
+  <a href="https://github.com/sanginiv11/Satellite-Based-Land-Cover-Classification-Using-Machine-Learning">View project</a> &nbsp;✦&nbsp; <a href="https://github.com/sanginiv11/Satellite-Based-Land-Cover-Classification-Using-Machine-Learning#notebook-figures">Results and figures</a>
 </div>
 
 <br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/hrv-dark.svg">
-    <img src="./assets/cards/hrv-light.svg" alt="Cognitive Workload from Heart Rate Variability: multiple linear regression predicting NASA-TLX workload from HRV features across 30 participants, with leave-one-participant-out validation. Python, regression, VIF analysis, Jupyter." width="100%">
-  </picture>
+  <a href="https://github.com/sanginiv11/Predicting-Cognitive-Workload-from-Heart-Rate-Variability">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/hrv-dark.svg">
+      <img src="./assets/cards/hrv-light.svg" alt="Heart Rate Variability and Cognitive Workload. I tested whether heart rate variability predicts mental workload across 30 participants. For people outside the training set, linear regression failed to beat a simple average workload prediction." width="100%">
+    </picture>
+  </a>
   <br>
-  <a href="https://github.com/sanginiv11/Predicting-Cognitive-Workload-from-Heart-Rate-Variability">repository</a>
+  <a href="https://github.com/sanginiv11/Predicting-Cognitive-Workload-from-Heart-Rate-Variability">View project</a> &nbsp;✦&nbsp; <a href="https://github.com/sanginiv11/Predicting-Cognitive-Workload-from-Heart-Rate-Variability#notebook-figures">Results and figures</a>
 </div>
 
 <br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/chest-xray-dark.svg">
-    <img src="./assets/cards/chest-xray-light.svg" alt="Chest X-ray Lung Segmentation and Enhancement: a classical image-processing pipeline in MATLAB with CLAHE, Wiener filtering and Otsu-based segmentation, evaluated on 138 Montgomery X-rays. MATLAB, image processing, Dice and IoU." width="100%">
-  </picture>
+  <a href="https://github.com/sanginiv11/RESQNET">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/resqnet-dark.svg">
+      <img src="./assets/cards/resqnet-light.svg" alt="RESQNET. I built a map where users can submit fictional incidents, find nearby services and follow simulated responders. A Flask API assigns priority using keywords in each report." width="100%">
+    </picture>
+  </a>
   <br>
-  <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation">repository</a>
+  <a href="https://github.com/sanginiv11/RESQNET">View project</a> &nbsp;✦&nbsp; <a href="https://resqnetapp.netlify.app">Try the simulation</a>
 </div>
+
+<br>
 
 <p align="center"><sub>More experiments live in <a href="https://github.com/sanginiv11?tab=repositories">my repositories</a>.</sub></p>
 
@@ -91,7 +95,7 @@ I like the places where electronics, mathematics and computation overlap: a sign
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/panels/tools-dark.svg">
-    <img src="./assets/panels/tools-light.svg" alt="Tools of my trade. Programming: Python, C, C++, SQL. Software development: React, Vite, Flask, REST APIs, JavaScript, HTML, CSS. AI and machine learning: NumPy, Pandas, scikit-learn, Matplotlib, XGBoost. Electronics and signal processing: MATLAB, Simulink, LTspice, FFT and DSP. Development tools: Git, GitHub, Linux, VS Code, Jupyter, Render, Netlify." width="100%">
+    <img src="./assets/panels/tools-light.svg" alt="Tools of my trade. Programming: Python, C, C++, SQL. Software development: React, Vite, Flask, REST APIs, JavaScript, HTML, CSS. AI and machine learning: NumPy, Pandas, scikit-learn, Matplotlib, PyTorch. Electronics and signal processing: MATLAB, Simulink, LTspice, FFT and DSP. Development tools: Git, GitHub, Linux, VS Code, Jupyter, Render, Netlify." width="100%">
   </picture>
 </div>
 
