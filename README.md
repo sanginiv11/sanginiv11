@@ -6,10 +6,6 @@
   <img src="./assets/dividers/stars.svg" alt="" width="100%">
 </div>
 
-<p align="center">
-  <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation">Chest X-ray</a> &nbsp;·&nbsp; <a href="https://github.com/sanginiv11/Satellite-Based-Land-Cover-Classification-Using-Machine-Learning">Satellite classification</a> &nbsp;·&nbsp; <a href="https://github.com/sanginiv11/Predicting-Cognitive-Workload-from-Heart-Rate-Variability">Heart rate variability</a> &nbsp;·&nbsp; <a href="https://github.com/sanginiv11/RESQNET">RESQNET</a>
-</p>
-
 <!-- ABOUT -->
 <div align="center">
   <picture>
@@ -134,7 +130,7 @@ I work with images and signals, from satellite pixels to the time between heartb
     <source media="(prefers-color-scheme: dark)"
       srcset="https://raw.githubusercontent.com/sanginiv11/sanginiv11/output/github-snake-dark.svg">
     <img src="https://raw.githubusercontent.com/sanginiv11/sanginiv11/output/github-snake.svg"
-      alt="A pastel snake eating my contribution graph"
+      alt="A pink snake eating my green GitHub contribution squares"
       width="100%">
   </picture>
 </div>
