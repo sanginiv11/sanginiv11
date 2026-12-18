@@ -34,7 +34,7 @@ I work with images and signals, from satellite pixels to the time between heartb
     </picture>
   </a>
   <br>
-  <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation">View project</a> &nbsp;✦&nbsp; <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation/blob/main/STUDY.md">Study design</a>
+  <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation">View project</a> &nbsp;✦&nbsp; <a href="https://github.com/sanginiv11/chest-xray-lung-segmentation/blob/main/STUDY.md">Study design</a> &nbsp;✦&nbsp; <a href="https://sangini-lung-segmentation.onrender.com/">Try the live demo</a>
 </div>
 
 <br>
