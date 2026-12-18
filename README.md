@@ -16,7 +16,7 @@
 
 I'm an Electronics and Telecommunication Engineering student at **Symbiosis Institute of Technology, Pune**, with a minor in Artificial Intelligence and Machine Learning. I graduate in 2028.
 
-I like the places where electronics, mathematics and computation overlap: a signal that becomes a number, a number that becomes a model, and a model that ends up as something you can open in a browser. I'm interested in software engineering, applied AI and intelligent systems, and right now I'm learning Generative AI, DSA, Python and software architecture.
+I like the places where electronics, mathematics and computation overlap: a signal that becomes a number, a number that becomes a model, and a model that ends up as something you can open in a browser. I'm interested in software engineering, applied AI and intelligent systems, and right now I'm learning Generative AI, Python and software architecture.
 
 <p align="center"><i>Turning my &ldquo;I have no idea how to do this&rdquo; into deployed projects.</i></p>
 
